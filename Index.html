@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#ffffff">
+<title>Prinup · Brechó Pinup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yellowtail&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:only light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#ffffff; --text:#1c2f42; --muted:#6a869c;
+  --blue:#cfe6f7; --blue-soft:#f1f8fd; --blue-d:#7fb8de; --dot:#dcecf8;
+}
+*{box-sizing:border-box}
+html{background:#fff}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 30%,#fff 35%,transparent 80%),radial-gradient(var(--dot) 2.5px,transparent 3px) 0 0/22px 22px,#fff;color:var(--text);font-family:'Jost',system-ui,sans-serif;font-weight:300;font-size:14px;line-height:1.6}
+.script{font-family:'Yellowtail','Brush Script MT',cursive;font-weight:400}
+.scallop{height:12px;background:radial-gradient(circle at 10px 0,var(--blue) 9px,transparent 10px) repeat-x;background-size:20px 12px}
+main{max-width:400px;margin:0 auto;padding:40px 22px 30px;text-align:center}
+.avatar{width:124px;height:124px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;font-size:4rem;line-height:1;color:var(--text);background:radial-gradient(#fff 2px,transparent 2.5px) 0 0/14px 14px,linear-gradient(160deg,var(--blue),var(--blue-soft));border:3px solid var(--blue-d);box-shadow:4px 4px 0 var(--blue)}
+.tag{display:inline-block;background:var(--blue);padding:4px 16px;border-radius:99px;letter-spacing:3px;text-transform:uppercase;font-size:.6rem;margin:6px 0 10px}
+h1{font-size:3.4rem;line-height:1.1;margin:0}
+.sub{color:var(--muted);margin:0 0 30px;font-size:.88rem}
+.links{display:flex;flex-direction:column;gap:14px}
+.btn{display:block;padding:14px 20px;background:#fff;color:var(--text);text-decoration:none;font-size:.72rem;font-weight:500;letter-spacing:2px;text-transform:uppercase;border:2px solid var(--blue-d);border-radius:99px;box-shadow:3px 3px 0 var(--blue-d);transition:.15s}
+.btn:hover,.btn:focus-visible{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--blue-d);background:var(--blue);outline:none}
+.btn.main{background:var(--blue)}
+footer{margin-top:34px;color:var(--muted);font-size:.72rem}
+footer .script{display:block;font-size:1.6rem;color:var(--text)}
+</style>
+</head>
+<body>
+<div class="scallop"></div>
+<main>
+  <div class="avatar script">P</div>
+  <h1 class="script">Prinup</h1>
+  <div class="tag">★ Brechó pinup ★</div>
+  <p class="sub">Charme retrô, peças com história</p>
+  <nav class="links">
+    <a class="btn main" href="https://raphael557.github.io/Prinup/">🛍 Ver peças</a>
+    <a class="btn" href="#" target="_blank" rel="noopener">📸 Instagram</a>
+    <a class="btn" href="https://wa.me/5511915627852?text=Ol%C3%A1!%20Vim%20pelo%20link%20da%20Prinup%20%F0%9F%92%99" target="_blank" rel="noopener">💬 WhatsApp</a>
+    <a class="btn" href="mailto:email@exemplo.com">✉️ Fale comigo</a>
+  </nav>
+  <footer><span class="script">Prinup</span>© 2026 · Feito com carinho 💙</footer>
+</main>
+</body>
+</html>
